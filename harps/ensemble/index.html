@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ensemble | Heber Valley Harps</title>
+<title>Spring Ensemble | Heber Valley Harps</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
@@ -75,64 +75,136 @@
   </div>
 </div>
 
+<style>
+  .spring-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;}
+  .note-box{background:var(--gold-pale);border:1px solid var(--gold);padding:24px 28px;margin-top:16px;}
+  .note-box p{font-size:15px;}
+  .rsvp-banner{background:var(--red);color:white;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+  .rsvp-banner p{color:white;font-size:15px;margin:0;}
+  .rsvp-banner strong{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;}
+  .reg-form{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-top:20px;}
+  .reg-form label{display:block;font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:6px;}
+  .reg-form input{width:100%;font-family:'DM Sans',sans-serif;font-size:15px;padding:12px 14px;background:rgba(255,255,255,0.06);border:1px solid rgba(184,146,42,0.35);color:white;outline:none;}
+  .reg-form input:focus{border-color:var(--gold-light);}
+  .reg-form input::-webkit-calendar-picker-indicator{filter:invert(1);}
+  .reg-form .full{grid-column:1 / -1;}
+  .reg-form .hp{position:absolute;left:-9999px;}
+  .reg-status{font-size:14px;margin-top:4px;min-height:20px;}
+  .reg-status.ok{color:var(--gold-light);} .reg-status.err{color:#E8A0A0;}
+  @media(max-width:800px){.spring-grid,.reg-form,.pay-split{grid-template-columns:1fr !important;}}
+</style>
+
 <div class="section" style="padding-top:0">
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px">
+  <div class="rsvp-banner">
+    <p><strong>RSVP by December 1</strong><br>Alissa needs participant numbers to pass along to the Temple Celebration Committee.</p>
+    <a href="#register" class="btn" style="background:white;color:var(--red)">Register now ↓</a>
+  </div>
+</div>
+
+<div class="section" style="padding-top:0">
+  <div class="spring-grid">
     <div>
-      <p class="eyebrow">Fall rehearsals</p>
+      <p class="eyebrow">Spring 2027 rehearsals</p>
       <h2>Schedule</h2>
-      <ul class="rehearsal-list mt-16">
-        <li><span class="rdate">27 Aug</span><span>First fall rehearsal</span></li>
-        <li><span class="rdate">10 Sept</span><span>Rehearsal</span></li>
-        <li><span class="rdate">24 Sept</span><span>Rehearsal</span></li>
-        <li><span class="rdate">8 Oct</span><span>Rehearsal</span></li>
-        <li><span class="rdate">22 Oct</span><span>Rehearsal</span></li>
-        <li><span class="rdate">5 Nov</span><span>Rehearsal</span></li>
-        <li><span class="rdate">19 Nov</span><span>Final rehearsal</span></li>
+      <div class="note-box">
+        <p class="eyebrow" style="margin-bottom:8px">Coming soon</p>
+        <p>The spring rehearsal schedule will be released soon. This semester, rehearsals will be <strong>scheduled by song</strong> instead of our regular bi-weekly rehearsals, so harpists only attend the rehearsals for the pieces they are playing.</p>
+        <p style="font-size:13px;color:var(--muted);margin-top:10px">Rehearsals are held Thursdays, 6:00 to 8:00 pm in Midway, starting January 7.</p>
+      </div>
+      <ul class="rehearsal-list mt-24">
+        <li><span class="rdate">Dec</span><span>Music assigned</span></li>
+        <li><span class="rdate">4 Jan</span><span>Tuition due</span></li>
+        <li><span class="rdate">7 Jan</span><span>Rehearsals begin (by song)</span></li>
+        <li><span class="rdate">End Feb</span><span>All assigned music fully learned (memorizing not required)</span></li>
       </ul>
     </div>
     <div>
       <p class="eyebrow">Performances</p>
       <h2>Concerts</h2>
       <div class="mt-16">
-        <div class="concert-item"><span class="cname">Midway Tree Lighting</span><span class="cdate"><strong>28 Nov</strong></span></div>
-        <div class="concert-item"><span class="cname">Studio Concert</span><span class="cdate"><strong>1 Dec</strong></span></div>
+        <div class="concert-item"><span class="cname">Studio Concert</span><span class="cdate"><strong>26 or 27 Apr</strong></span></div>
+        <div class="concert-item"><span class="cname">Utah Harp Festival</span><span class="cdate"><strong>1 May</strong></span></div>
+        <div class="concert-item"><span class="cname">Fireside</span><span class="cdate"><strong>TBD</strong></span></div>
+        <div class="concert-item" style="border:1px solid var(--gold)"><span class="cname">Salt Lake Temple Celebration Stage</span><span class="cdate"><strong>7 May, 3:30 pm</strong></span></div>
       </div>
       <div style="background:var(--warm-white);border:1px solid var(--border);padding:24px;margin-top:24px">
-        <p class="eyebrow">Fall tuition</p>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:42px;color:var(--dark)">$300</p>
-        <p style="font-size:13px;color:var(--muted);margin-top:8px">Includes tuition, music, and fall t-shirt (harpist). Parent shirts and sweatshirts available separately.</p>
+        <p class="eyebrow">Spring tuition</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:42px;color:var(--dark)">$350</p>
+        <p style="font-size:13px;color:var(--muted);margin-top:8px">Due January 4. Spring tuition is above our usual semester rate to cover the special event coordination, additional rehearsals, and music this season requires.</p>
       </div>
     </div>
   </div>
 </div>
 
-<div class="section" style="padding-top:0">
+<div class="section" style="padding-top:0" id="register">
   <p class="eyebrow">Registration &amp; Payment</p>
-  <h2>Join the Fall Ensemble</h2>
+  <h2>Join the Spring Ensemble</h2>
   <div class="payment-box mt-24">
-    <p class="eyebrow" style="color:var(--gold)">Payment schedule</p>
-    <div class="payment-row">
-      <div class="payment-item"><div class="amount">$50</div><div class="when">Deposit due by 17 August</div><p style="font-size:13px;color:rgba(255,255,255,0.5);margin-top:8px">Secures your spot in the ensemble.</p></div>
-      <div class="payment-item"><div class="amount">$250</div><div class="when">Balance due by first rehearsal (27 Aug)</div><p style="font-size:13px;color:rgba(255,255,255,0.5);margin-top:8px">Or ask Alissa about a monthly payment plan.</p></div>
-    </div>
-    <div style="margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.1);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start">
+    <div class="pay-split" style="display:grid;grid-template-columns:3fr 2fr;gap:40px;align-items:start">
+      <div>
+        <p class="eyebrow" style="color:var(--gold)">Registration form</p>
+        <p style="font-size:14px;color:rgba(255,255,255,0.6)">Please register by <strong style="color:var(--gold-light)">December 1</strong>. Submit one form per harpist.</p>
+        <form id="ensembleRegForm" class="reg-form" novalidate>
+          <div><label for="parentName">Parent name</label><input id="parentName" name="parentName" type="text" autocomplete="name" required></div>
+          <div><label for="harpistName">Harpist name</label><input id="harpistName" name="harpistName" type="text" required></div>
+          <div><label for="birthday">Harpist birthday</label><input id="birthday" name="birthday" type="date" required></div>
+          <div><label for="phone">Contact phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(435) 555-1234" required></div>
+          <div class="full"><label for="email">Contact email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="full"><button type="submit" class="btn btn-gold" id="regSubmit">Submit Registration</button></div>
+          <div class="full reg-status" id="regStatus" role="status"></div>
+        </form>
+      </div>
       <div>
         <p class="eyebrow" style="color:var(--gold)">Pay via Venmo</p>
         <div style="color:var(--gold-light);font-family:'Cormorant Garamond',serif;font-size:26px;margin-top:8px">@alissaqueenofharps</div>
-        <p style="font-size:13px;color:rgba(255,255,255,0.5);margin-top:8px">Include your student's name and "Fall Ensemble" in the note.</p>
+        <p style="font-size:13px;color:rgba(255,255,255,0.5);margin-top:8px">$350 due January 4. Include your student's name and "Spring Ensemble" in the note. Ask Alissa about a monthly payment plan.</p>
+        <p class="eyebrow" style="color:var(--gold);margin-top:28px">Background checks</p>
+        <p style="font-size:13px;color:rgba(255,255,255,0.5)">Every performer completes a background check before the Celebration. Parents complete one for themselves and one for their participating child. The link is emailed to registered families.</p>
         <div class="social-strip mt-16">
           <a href="mailto:alissa.s.amundson@gmail.com" class="social-link" style="color:rgba(255,255,255,0.5)">✉ Email Alissa</a>
           <a href="https://instagram.com/alissaqueenofharps" target="_blank" class="social-link" style="color:rgba(255,255,255,0.5)">📷 @alissaqueenofharps</a>
         </div>
       </div>
-      <div>
-        <p class="eyebrow" style="color:var(--gold)">Registration form</p>
-        <p style="font-size:14px;color:rgba(255,255,255,0.6);margin-bottom:16px">Complete the registration form to officially join the ensemble. Send your deposit via Venmo to hold your spot.</p>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc6ThRe5IHXyQ-MEpGWhd_9_8gm1bslXSqko71Z50I9G3MCyQ/viewform?usp=header" target="_blank" class="btn btn-gold">Open Registration Form ↗</a>
-      </div>
     </div>
   </div>
 </div>
+
+<script>
+(function(){
+  // Paste the Web App URL from Apps Script (Deploy > New deployment) here:
+  var SCRIPT_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+  var form = document.getElementById('ensembleRegForm');
+  var status = document.getElementById('regStatus');
+  var btn = document.getElementById('regSubmit');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    status.className = 'full reg-status'; status.textContent = '';
+    if (!form.checkValidity()) {
+      status.className = 'full reg-status err';
+      status.textContent = 'Please fill in every field with a valid phone and email.';
+      return;
+    }
+    if (SCRIPT_URL.indexOf('script.google.com') === -1) {
+      status.className = 'full reg-status err';
+      status.textContent = 'Online registration opens shortly. In the meantime, please email alissa.s.amundson@gmail.com to RSVP.';
+      return;
+    }
+    btn.disabled = true; btn.textContent = 'Submitting...';
+    fetch(SCRIPT_URL, { method:'POST', mode:'no-cors', body:new URLSearchParams(new FormData(form)) })
+      .then(function(){
+        form.reset();
+        status.className = 'full reg-status ok';
+        status.textContent = 'Thank you! Your registration was received. Alissa will be in touch with next steps.';
+      })
+      .catch(function(){
+        status.className = 'full reg-status err';
+        status.textContent = 'Something went wrong. Please try again or email alissa.s.amundson@gmail.com.';
+      })
+      .finally(function(){ btn.disabled = false; btn.textContent = 'Submit Registration'; });
+  });
+})();
+</script>
 
 <footer>
   <div class="footer-inner">
